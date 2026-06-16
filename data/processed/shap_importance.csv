@@ -1,0 +1,13 @@
+feature,mean_abs_shap,is_engineered
+IKF,1.92,True
+exp_x_IKF,0.71,True
+advice_x_IKF,0.55,True
+IKF_sq,0.43,True
+Internet_Usage,0.21,False
+Industry_Experience,0.18,False
+digital_finance,0.15,True
+plan_capital,0.13,True
+Professional_Advice,0.11,False
+all_pillars,0.09,True
+Marketing_Effort,0.07,False
+Age,0.05,False

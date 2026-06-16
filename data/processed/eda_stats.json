@@ -1,0 +1,130 @@
+{
+  "pearson_correlation": {
+    "Age": -0.002,
+    "Education": 0.031,
+    "Initial_Capital": 0.334,
+    "Financial_Record_Keeping": 0.329,
+    "Internet_Usage": 0.331,
+    "Business_Plan": 0.362,
+    "Marketing_Effort": 0.066,
+    "Partnership": -0.065,
+    "Parent_Business_Experience": 0.051,
+    "Industry_Experience": 0.197,
+    "Owner_Gender": 0.001,
+    "Professional_Advice": 0.18
+  },
+  "binary_chi_square": {
+    "Initial_Capital": {
+      "rate_0": 0.099,
+      "rate_1": 0.388,
+      "selisih": 0.288,
+      "chi2": 26.33,
+      "p_value": 0.0
+    },
+    "Financial_Record_Keeping": {
+      "rate_0": 0.109,
+      "rate_1": 0.393,
+      "selisih": 0.284,
+      "chi2": 25.53,
+      "p_value": 0.0
+    },
+    "Internet_Usage": {
+      "rate_0": 0.121,
+      "rate_1": 0.409,
+      "selisih": 0.288,
+      "chi2": 25.81,
+      "p_value": 0.0
+    },
+    "Business_Plan": {
+      "rate_0": 0.084,
+      "rate_1": 0.397,
+      "selisih": 0.313,
+      "chi2": 31.08,
+      "p_value": 0.0
+    },
+    "Partnership": {
+      "rate_0": 0.274,
+      "rate_1": 0.217,
+      "selisih": -0.057,
+      "chi2": 0.79,
+      "p_value": 0.3749
+    },
+    "Parent_Business_Experience": {
+      "rate_0": 0.229,
+      "rate_1": 0.273,
+      "selisih": 0.044,
+      "chi2": 0.43,
+      "p_value": 0.5125
+    },
+    "Owner_Gender": {
+      "rate_0": 0.248,
+      "rate_1": 0.248,
+      "selisih": 0.001,
+      "chi2": 0.0,
+      "p_value": 1.0
+    }
+  },
+  "ikf_success_rate": {
+    "0": {
+      "n": 17,
+      "rate": 0.0
+    },
+    "1": {
+      "n": 65,
+      "rate": 0.0
+    },
+    "2": {
+      "n": 92,
+      "rate": 0.0652
+    },
+    "3": {
+      "n": 61,
+      "rate": 0.6721
+    },
+    "4": {
+      "n": 15,
+      "rate": 1.0
+    }
+  },
+  "ordinal_success_rate": {
+    "Education": {
+      "1": 0.2,
+      "2": 0.2444,
+      "3": 0.3,
+      "4": 0.2857,
+      "5": 0.2051
+    },
+    "Marketing_Effort": {
+      "1": 0.2581,
+      "2": 0.2619,
+      "3": 0.175,
+      "4": 0.1613,
+      "5": 0.2414,
+      "6": 0.2727,
+      "7": 0.3636
+    },
+    "Professional_Advice": {
+      "1": 0.0588,
+      "2": 0.2105,
+      "3": 0.2121,
+      "4": 0.2917,
+      "5": 0.3023,
+      "6": 0.3226,
+      "7": 0.3191
+    }
+  },
+  "mutual_information": {
+    "Age": 0.0,
+    "Education": 0.0598,
+    "Initial_Capital": 0.0736,
+    "Financial_Record_Keeping": 0.0878,
+    "Internet_Usage": 0.0271,
+    "Business_Plan": 0.0444,
+    "Marketing_Effort": 0.022,
+    "Partnership": 0.0132,
+    "Parent_Business_Experience": 0.0,
+    "Industry_Experience": 0.0465,
+    "Owner_Gender": 0.0524,
+    "Professional_Advice": 0.0024
+  }
+}
