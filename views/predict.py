@@ -50,8 +50,8 @@ with col_in:
             fin = st.toggle("Pembukuan baik", value=False)
             net = st.toggle("Memakai internet", value=False)
             plan = st.toggle("Punya rencana bisnis", value=False)
-            partner = st.toggle("Punya kemitraan", value=False)
-            parent = st.toggle("Orang tua pernah berbisnis", value=False)
+            partner = st.toggle("Saran professional", value=False)
+            parent = st.toggle("Pengalaman industri", value=False)
         submitted = st.form_submit_button("Hitung prediksi", use_container_width=True, type="primary")
 
 profile = {
